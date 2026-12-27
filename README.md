@@ -17,10 +17,12 @@
   <a href="data/glossary.md"><strong>واژه‌نامه و راهنمای سبک</strong></a>
 </p>
 
-![وضعیت](https://img.shields.io/badge/مخزن-خصوصی%20(Private)-1b4d3e?style=flat-square)
-![صفحات](https://img.shields.io/badge/صفحات-۱۹۷%20صفحه-2f2d28?style=flat-square)
-![پانوشت‌ها](https://img.shields.io/badge/پانوشت‌ها-۲۰۲%20منبع-1c4e80?style=flat-square)
-![قلم](https://img.shields.io/badge/فونت-لحظه%20(Lahzeh)-5c584e?style=flat-square)
+<p>
+  <img src="assets/badges/chapters.svg" alt="۱۳ فصل">
+  <img src="assets/badges/pages.svg" alt="۱۹۷ صفحه">
+  <img src="assets/badges/endnotes.svg" alt="۲۰۲ پانوشت">
+  <img src="assets/badges/font.svg" alt="قلم لحظه">
+</p>
 
 </div>
 
@@ -36,7 +38,7 @@
 
 ## پیش‌نمایش صفحات کتاب
 
-| روی جلد | فهرست مطالب | نمودار آستانه خودمختاری (فصل ۱) | پشت جلد |
+| روی جلد | فهرست مطالب | نمودار فصل ۱ | پشت جلد |
 | :---: | :---: | :---: | :---: |
 | <img src="assets/previews/cover.png" width="210" alt="روی جلد"> | <img src="assets/previews/toc.png" width="210" alt="فهرست مطالب"> | <img src="assets/previews/chapter_01_chart.png" width="210" alt="نمودار فصل ۱"> | <img src="assets/previews/back_cover.png" width="210" alt="پشت جلد"> |
 
@@ -80,6 +82,7 @@
 ```text
 messy-jobs-fa/
 ├── assets/
+│   ├── badges/                     # نشان‌های برداری فارسی صفحه معرفی
 │   ├── banner.png                  # بنر عریض صفحه معرفی مخزن
 │   ├── fonts/                      # فایل‌های محلی قلم لحظه (Medium & Bold)
 │   ├── images/                     # تصاویر استخراج‌شده و اصلاح‌شده کتاب
@@ -96,14 +99,14 @@ messy-jobs-fa/
 │   └── .nojekyll
 ├── pdf/
 │   ├── Messy-Jobs-FA.pdf           # نسخه کامل فارسی آماده چاپ (۱۹۷ صفحه)
-│   └── Messy-Jobs-EN-2026.pdf      # نسخه اصلی انگلیسی (آرشیو خصوصی)
+│   └── Messy-Jobs-EN-2026.pdf      # نسخه اصلی انگلیسی
 ├── scripts/
 │   ├── extract_pdf.py              # استخراج تصاویر و پانوشت‌ها از PDF اصلی
 │   ├── build_book.py               # ساخت خودکار docs/index.html از فصل‌ها
 │   └── export_pdf.py               # تولید PDF نهایی با Playwright و Chrome
 ├── .github/workflows/
 │   └── deploy-pages.yml            # ورک‌فلوی آماده استقرار GitHub Pages
-└── LICENSE-NOTE.md                 # یادداشت حق نشر و کاربری خصوصی
+└── LICENSE-NOTE.md                 # یادداشت حق نشر
 ```
 
 ---
@@ -120,6 +123,6 @@ uv run --with playwright python3 scripts/export_pdf.py
 
 ---
 
-## حق نشر و کاربری
+## یادداشت حق نشر
 
-کتاب اصلی دارای حق نشر (`© 2026 Luis Garicano, Jin Li, Yanhui Wu — Upriver Press`) است. این مخزن به‌صورت **خصوصی (Private)** صرفاً برای مطالعه و آرشیو شخصی نگه‌داری می‌شود. ورک‌فلوی `GitHub Pages` نیز در [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) آماده قرار گرفته است؛ توجه کنید که فعال‌سازی `GitHub Pages` روی مخزن خصوصی نیازمند حساب `GitHub Pro` است (در غیر این صورت می‌توانید [`docs/index.html`](docs/index.html) را مستقیماً به‌صورت محلی در مرورگر باز کنید). جزئیات بیشتر در [`LICENSE-NOTE.md`](LICENSE-NOTE.md).
+کتاب اصلی دارای حق نشر (`© 2026 Luis Garicano, Jin Li, Yanhui Wu — Upriver Press`) است. ترجمه فارسی، طراحی وب و اسکریپت‌های حروف‌چینی این پروژه توسط **احسان شهبازی** (دانشجوی علم داده بهشتی) تهیه شده‌اند. جزئیات بیشتر در [`LICENSE-NOTE.md`](LICENSE-NOTE.md).
